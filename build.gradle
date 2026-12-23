@@ -24,8 +24,8 @@ buildscript {
 
 plugins {
     id "groovy"
-    id("com.gradleup.shadow") version "9.6.0"
-    id("io.micronaut.application") version "5.0.2"
+    id("com.gradleup.shadow") version "9.6.1"
+    id("io.micronaut.application") version "5.1.0"
     id "jacoco"
 }
 
@@ -60,7 +60,7 @@ dependencies {
 
     runtimeOnly("ch.qos.logback:logback-classic")
 
-    implementation 'com.trevorism:micronaut-utility-beans:3.0.0'
+    implementation 'com.trevorism:micronaut-utility-beans:3.0.1'
     implementation 'com.trevorism:datastore-client:4.2.1'
     implementation 'com.trevorism:schedule-client:1.0.0'
 
